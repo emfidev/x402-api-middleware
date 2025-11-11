@@ -1,8 +1,9 @@
 ---
 marp: true
-theme: default
+theme: emfi
 paginate: true
 title: x402-api-middleware — Monetizing the API Economy
+footer: "© 2025 EmFi - https://www.emfi.dev"
 ---
 
 # 💠 x402-api-middleware  
@@ -19,6 +20,8 @@ title: x402-api-middleware — Monetizing the API Economy
 
 ---
 
+ 
+
 ## ⚡ Enter X402
 
 > **X402** — the emerging standard for **machine-to-machine payments** on **Solana**
@@ -28,6 +31,8 @@ title: x402-api-middleware — Monetizing the API Economy
 - Supports **micropayments** and **streaming access**
 
 ---
+
+ 
 
 ## 🧠 The Project
 
@@ -39,6 +44,8 @@ title: x402-api-middleware — Monetizing the API Economy
 
 ---
 
+ 
+
 ## 🧱 Architecture Overview
 
 
@@ -48,6 +55,8 @@ title: x402-api-middleware — Monetizing the API Economy
 - If missing → returns payment instructions (402 Payment Required)
 
 ---
+
+ 
 
 ## 💰 Example Flow
 
@@ -61,6 +70,8 @@ title: x402-api-middleware — Monetizing the API Economy
 4. Access granted instantly  
 
 ---
+
+ 
 
 ## 🚀 Roadmap
 
@@ -77,6 +88,8 @@ title: x402-api-middleware — Monetizing the API Economy
 
 ---
 
+ 
+
 ## 🌐 Ecosystem Vision
 
 - Open Source, community-driven  
@@ -86,10 +99,19 @@ title: x402-api-middleware — Monetizing the API Economy
 
 ---
 
-## 🤝 Join Us
 
-- GitHub: [github.com/emfidev/x402-api-middleware](#)
-- Hackathon: [solana.com/x402/hackathon](https://solana.com/x402/hackathon)
-- Mail: info@emfi.dev
+## 🤝 About Us
 
-Let’s make APIs **programmable and profitable**.
+EMFI provides embedded finance infrastructure — integrate payments, wallets, card issuing, KYC/KYB and cross-border money movement through a single, developer-friendly API. We specialize in payments and embedded money flows for platforms (SaaS, marketplaces, neobanks, and e-commerce).
+
+Built for trust and compliance (ISO 27001, SOC2, PCI‑DSS). EMFI is developer-first, focused on scalable, secure payments that embed directly into your product experience.
+
+ ---
+##  📍 +Info
+
+- Website: https://www.emfi.dev
+- GitHub: https://github.com/emfidev/x402-api-middleware
+- Hackathon: https://solana.com/x402/hackathon
+- Contact: info@emfi.dev
+
+Let's make APIs **programmable and profitable**.
